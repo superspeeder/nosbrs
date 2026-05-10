@@ -1,0 +1,15 @@
+[package]
+name = "kernel"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "kernel"
+test = false
+bench = false
+
+[dependencies]
+bootloader_api = "0.11.15"
+x86_64 = "0.15.4"
+lazy_static = { version = "1.5.0", features = ["spin_no_std"] }
+spin = "0.10.0"

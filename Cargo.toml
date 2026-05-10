@@ -1,0 +1,19 @@
+[workspace]
+members = ["kernel"]
+
+[package]
+name = "nosbrs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[build-dependencies]
+kernel = { path = "kernel", artifact = "bin", target = "x86_64-unknown-none" }
+bootloader = "0.11.15"
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
